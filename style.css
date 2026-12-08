@@ -29,86 +29,33 @@ body {
     background: linear-gradient(135deg, #fff1f5, #ffe0e9, #fff7fa);
 }
 
-.login-box {
-    width: 100%;
-    max-width: 420px;
-    padding: 45px 30px;
-    text-align: center;
-    background: rgba(255, 255, 255, 0.8);
-    border: 1px solid rgba(255, 255, 255, 0.9);
-    border-radius: 30px;
-    box-shadow: 0 20px 60px rgba(150, 60, 90, 0.15);
-    backdrop-filter: blur(12px);
-    position: relative;
-    z-index: 5;
-    animation: boxAppear 1s ease;
+
+    background:
+        linear-gradient(
+            rgba(25, 7, 12, .55),
+            rgba(25, 7, 12, .72)
+        ),
+        url("background.jpeg");
+
+    background-size: cover;
+    background-position: center;
 }
 
-.login-heart {
-    width: 80px;
-    height: 80px;
-    margin: 0 auto 20px;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    background: #fff0f4;
-    border-radius: 50%;
-    font-size: 40px;
-    animation: heartBeat 1.5s infinite;
+
+.background-dark {
+    position: absolute;
+    inset: 0;
+
+    background:
+        radial-gradient(
+            circle at center,
+            rgba(150, 45, 65, .15),
+            transparent 45%
+        );
+
+    pointer-events: none;
 }
 
-.login-box h1 {
-    font-size: 32px;
-    margin-bottom: 10px;
-}
-
-.login-box > p {
-    color: #86636e;
-    margin-bottom: 25px;
-}
-
-.login-box input {
-    width: 100%;
-    height: 55px;
-    border: 2px solid #f1c8d4;
-    border-radius: 15px;
-    outline: none;
-    padding: 0 18px;
-    font-family: inherit;
-    font-size: 16px;
-    text-align: center;
-    background: #fff;
-    transition: 0.3s;
-}
-
-.login-box input:focus {
-    border-color: #d85b7c;
-    box-shadow: 0 0 0 4px rgba(216, 91, 124, 0.1);
-}
-
-.login-box button {
-    width: 100%;
-    height: 55px;
-    margin-top: 15px;
-    border: none;
-    border-radius: 15px;
-    background: linear-gradient(135deg, #d94f73, #b9365b);
-    color: white;
-    font-family: inherit;
-    font-size: 17px;
-    font-weight: 700;
-    cursor: pointer;
-    transition: 0.3s;
-    box-shadow: 0 10px 25px rgba(185, 54, 91, 0.25);
-}
-
-.login-box button:hover {
-    transform: translateY(-2px);
-}
-
-.login-box button:active {
-    transform: scale(0.97);
-}
 
 #passwordMessage {
     min-height: 25px;
